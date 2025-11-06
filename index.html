@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚀 Моя Mini App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🚀 Моя Mini App</h1>
+            <p>Размещено на GitHub Pages</p>
+        </header>
+
+        <main class="main">
+            <div class="card">
+                <h2>👋 Приветствие</h2>
+                <button class="btn btn-primary" onclick="showAlert()">
+                    Показать приветствие
+                </button>
+            </div>
+
+            <div class="card">
+                <h2>👤 Профиль</h2>
+                <button class="btn btn-secondary" onclick="showUserInfo()">
+                    Показать мои данные
+                </button>
+                <div id="userData" class="user-data">
+                    <h3>Данные пользователя:</h3>
+                    <pre id="userDataContent"></pre>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>📨 Отправка данных</h2>
+                <div class="form-group">
+                    <input type="text" id="messageInput" class="form-input" placeholder="Введите сообщение...">
+                </div>
+                <button class="btn btn-success" onclick="sendMessage()">
+                    Отправить боту
+                </button>
+            </div>
+
+            <div class="card">
+                <h2>🎮 Действия</h2>
+                <button class="btn btn-info" onclick="changeTheme()">
+                    Сменить тему
+                </button>
+                <button class="btn btn-warning" onclick="showConfirm()">
+                    Подтверждение
+                </button>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Сделано с ❤️ на HTML/CSS/JS + Python</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
